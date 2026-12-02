@@ -58,20 +58,20 @@
     "set-value": "^4.1.0",
     "tmpl": "^1.0.5",
     "typescript": "^5.9.3",
-    "ws": "8.21.3"
+    "ws": "8.23.1"
   },
   "overrides": {
     "brace-expansion": "1.1.21",
     "form-data": "4.0.6",
-    "ws": "8.21.3",
+    "ws": "8.23.1",
     "js-yaml": "4.3.2",
     "@babel/core": "7.29.7",
     "ajv": "6.15.0",
     "@tootallnate/once": "2.0.1",
     "http-cache-semantics": "4.3.0",
     "deepmerge": "4.1.1",
-    "minimatch@>=7": "11.0.4",
-    "glob@>=9": "14.0.3"
+    "minimatch@>=7": "11.0.10",
+    "glob@>=9": "14.0.7"
   },
   "keywords": [],
   "author": "",
