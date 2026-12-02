@@ -121,11 +121,11 @@ export class Transaction extends MpacRecord<TransactionData> {
     if ((m = tier.match(/^Per Unit Pricing \((\d+) users\)$/i))) {
       return +m[1];
     }
-    if ((m = tier.match(/^(\d+) Users?$/))) {
+    if ((m = tier.match(/^(\d+) (Users?|Agents?)$/))) {
       return +m[1];
     }
     // Considering negative values as 0 users
-    if (tier.match(/^-(\d+) Users?$/)) {
+    if (tier.match(/^-(\d+) (Users?|Agents?)$/)) {
       return 0;
     }
 

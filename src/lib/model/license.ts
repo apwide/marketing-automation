@@ -164,7 +164,7 @@ export class License extends MpacRecord<LicenseData> {
         return -1;
     }
 
-    const m = tier.match(/^(\d+) Users$/);
+    const m = tier.match(/^(\d+) (Users|Agents?)$/);
     assert.ok(m, `Unknown license tier: ${tier}`);
 
     return + m[1];
